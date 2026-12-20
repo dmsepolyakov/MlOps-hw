@@ -13,3 +13,7 @@ ipykernel
 
 matplotlib
 seaborn
+
+fastapi
+uvicorn[standard]
+pydantic
