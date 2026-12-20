@@ -34,3 +34,8 @@ mlflow.db
 mlflow.db-journal
 mlflow.db-shm
 mlflow.db-wal
+
+listings.csv
+
+__pycache__/
+.pytest_cache/
