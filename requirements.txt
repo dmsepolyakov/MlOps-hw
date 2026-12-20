@@ -17,3 +17,5 @@ seaborn
 fastapi
 uvicorn[standard]
 pydantic
+
+mlflow

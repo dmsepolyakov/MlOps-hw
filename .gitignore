@@ -28,3 +28,9 @@ model.pkl
 
 .DS_Store
 Thumbs.db
+
+mlruns/
+mlflow.db
+mlflow.db-journal
+mlflow.db-shm
+mlflow.db-wal

@@ -31,10 +31,21 @@ FEATURES = NUMERIC_FEATURES + CATEGORICAL_FEATURES
 TARGET = "price"
 
 
-def build_pipeline():
+def build_pipeline(
+    n_estimators=200,
+    max_depth=15,
+    min_samples_leaf=5,
+    random_state=42
+):
     """
     Создаёт полный ML Pipeline:
     предобработка данных + модель Random Forest.
+
+    Параметры:
+    n_estimators — количество деревьев;
+    max_depth — максимальная глубина деревьев;
+    min_samples_leaf — минимальное количество объектов в листе;
+    random_state — фиксированное состояние генератора случайных чисел.
     """
 
     # Обработка числовых признаков
@@ -68,10 +79,10 @@ def build_pipeline():
             (
                 "model",
                 RandomForestRegressor(
-                    n_estimators=200,
-                    max_depth=15,
-                    min_samples_leaf=5,
-                    random_state=42,
+                    n_estimators=n_estimators,
+                    max_depth=max_depth,
+                    min_samples_leaf=min_samples_leaf,
+                    random_state=random_state,
                     n_jobs=-1,
                 ),
             ),
