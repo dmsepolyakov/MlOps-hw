@@ -1,0 +1,16 @@
+name: mlops-project
+
+services:
+  train:
+    build:
+      context: .
+      dockerfile: Dockerfile.train
+
+    env_file:
+      - .env
+
+    volumes:
+      - model_data:/app/models
+
+volumes:
+  model_data:
