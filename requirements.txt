@@ -19,3 +19,6 @@ uvicorn[standard]
 pydantic
 
 mlflow
+
+pytest
+httpx
